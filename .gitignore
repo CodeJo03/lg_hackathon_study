@@ -1,0 +1,22 @@
+# Data files (too large for git)
+data/
+*.csv
+
+# Model files (binary, too large for git)
+model/
+*.cbm
+*.pt
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Zip files
+*.zip
